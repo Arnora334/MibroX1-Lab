@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0",
+  "capture_type": "readonly_gatt_discovery",
+  "captured_at_utc": "2026-12-27T14:07:58.199438+00:00",
+  "target_address": "CE:90:6C:DD:C2:11",
+  "read_standard_sig_enabled": true,
+  "service_count": 3,
+  "services": [
+    {
+      "handle": "0x0001",
+      "uuid": "00001800-0000-1000-8000-00805f9b34fb",
+      "classification": "SIG-16bit (0x1800)",
+      "description": "Generic Access Profile",
+      "characteristics": [
+        {
+          "handle": "0x0002",
+          "uuid": "00002a00-0000-1000-8000-00805f9b34fb",
+          "classification": "SIG-16bit (0x2A00)",
+          "description": "Device Name",
+          "properties": [
+            "read"
+          ],
+          "descriptors": [],
+          "standard_sig_read": {
+            "status": "ok",
+            "sig_name": "Device Name",
+            "raw_hex": "58504157303035",
+            "length": 7,
+            "utf8": "XPAW005"
+          }
+        },
+        {
+          "handle": "0x0004",
+          "uuid": "00002a01-0000-1000-8000-00805f9b34fb",
+          "classification": "SIG-16bit (0x2A01)",
+          "description": "Appearance",
+          "properties": [
+            "read"
+          ],
+          "descriptors": [],
+          "standard_sig_read": {
+            "status": "ok",
+            "sig_name": "Appearance",
+            "raw_hex": "0000",
+            "length": 2
+          }
+        },
+        {
+          "handle": "0x0006",
+          "uuid": "00002a04-0000-1000-8000-00805f9b34fb",
+          "classification": "SIG-16bit (0x2A04)",
+          "description": "Peripheral Preferred Connection Parameters",
+          "properties": [
+            "read"
+          ],
+          "descriptors": [],
+          "standard_sig_read": null
+        }
+      ]
+    },
+    {
+      "handle": "0x0008",
+      "uuid": "6e400001-b5a3-f393-e0a9-e50e24dcca9e",
+      "classification": "Vendor-128bit",
+      "description": "Nordic UART Service",
+      "characteristics": [
+        {
+          "handle": "0x0009",
+          "uuid": "6e400003-b5a3-f393-e0a9-e50e24dcca9e",
+          "classification": "Vendor-128bit",
+          "description": "Nordic UART TX",
+          "properties": [
+            "notify"
+          ],
+          "descriptors": [
+            {
+              "handle": "0x000B",
+              "uuid": "00002902-0000-1000-8000-00805f9b34fb",
+              "classification": "SIG-16bit (0x2902)",
+              "description": "Client Characteristic Configuration"
+            }
+          ],
+          "standard_sig_read": null
+        },
+        {
+          "handle": "0x000C",
+          "uuid": "6e400002-b5a3-f393-e0a9-e50e24dcca9e",
+          "classification": "Vendor-128bit",
+          "description": "Nordic UART RX",
+          "properties": [
+            "write-without-response"
+          ],
+          "descriptors": [],
+          "standard_sig_read": null
+        }
+      ]
+    },
+    {
+      "handle": "0x0027",
+      "uuid": "0000fe59-0000-1000-8000-00805f9b34fb",
+      "classification": "SIG-16bit (0xFE59)",
+      "description": "Nordic Semiconductor ASA",
+      "characteristics": [
+        {
+          "handle": "0x0028",
+          "uuid": "8ec90001-f315-4f60-9fb8-838830daea50",
+          "classification": "Vendor-128bit",
+          "description": "DFU Control Point",
+          "properties": [
+            "notify",
+            "write"
+          ],
+          "descriptors": [
+            {
+              "handle": "0x002A",
+              "uuid": "00002902-0000-1000-8000-00805f9b34fb",
+              "classification": "SIG-16bit (0x2902)",
+              "description": "Client Characteristic Configuration"
+            }
+          ],
+          "standard_sig_read": null
+        },
+        {
+          "handle": "0x002B",
+          "uuid": "8ec90002-f315-4f60-9fb8-838830daea50",
+          "classification": "Vendor-128bit",
+          "description": "DFU Packet",
+          "properties": [
+            "read",
+            "write-without-response"
+          ],
+          "descriptors": [],
+          "standard_sig_read": null
+        },
+        {
+          "handle": "0x002D",
+          "uuid": "00000003-0000-1000-8000-00805f9b34fb",
+          "classification": "SIG-16bit (0x0003)",
+          "description": "RFCOMM",
+          "properties": [
+            "notify",
+            "read",
+            "write"
+          ],
+          "descriptors": [
+            {
+              "handle": "0x002F",
+              "uuid": "00002902-0000-1000-8000-00805f9b34fb",
+              "classification": "SIG-16bit (0x2902)",
+              "description": "Client Characteristic Configuration"
+            }
+          ],
+          "standard_sig_read": null
+        }
+      ]
+    }
+  ]
+}

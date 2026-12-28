@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "capture_type": "passive_ble_advertising",
+  "captured_at_utc": "2026-12-27T14:07:17.582865+00:00",
+  "duration_seconds": 12.0,
+  "name_filter": null,
+  "device_count": 5,
+  "devices": [
+    {
+      "address": "57:82:7F:5E:1E:94",
+      "name": null,
+      "local_name": null,
+      "rssi": -56,
+      "tx_power": 11,
+      "service_uuids": [],
+      "manufacturer_data": {
+        "0x004C": "10053818d55a38"
+      },
+      "service_data": {}
+    },
+    {
+      "address": "51:D0:46:98:84:3C",
+      "name": null,
+      "local_name": null,
+      "rssi": -96,
+      "tx_power": 12,
+      "service_uuids": [],
+      "manufacturer_data": {
+        "0x004C": "1007291fc0d83c8178"
+      },
+      "service_data": {}
+    },
+    {
+      "address": "FB:1E:03:55:D5:F9",
+      "name": null,
+      "local_name": null,
+      "rssi": -96,
+      "tx_power": null,
+      "service_uuids": [],
+      "manufacturer_data": {
+        "0x004C": "12020000"
+      },
+      "service_data": {}
+    },
+    {
+      "address": "CE:90:6C:DD:C2:11",
+      "name": "XPAW005",
+      "local_name": "XPAW005",
+      "rssi": -100,
+      "tx_power": null,
+      "service_uuids": [],
+      "manufacturer_data": {
+        "0xFFF0": "ce906cddc211"
+      },
+      "service_data": {}
+    },
+    {
+      "address": "69:B1:BC:26:02:3F",
+      "name": null,
+      "local_name": null,
+      "rssi": -106,
+      "tx_power": 11,
+      "service_uuids": [],
+      "manufacturer_data": {
+        "0x004C": "1006371da2921d28"
+      },
+      "service_data": {}
+    }
+  ]
+}

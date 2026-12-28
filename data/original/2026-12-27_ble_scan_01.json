@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "capture_type": "passive_ble_advertising",
+  "captured_at_utc": "2026-12-27T14:00:09.997503+00:00",
+  "duration_seconds": 10.0,
+  "name_filter": null,
+  "device_count": 3,
+  "devices": [
+    {
+      "address": "57:82:7F:5E:1E:94",
+      "name": null,
+      "local_name": null,
+      "rssi": -84,
+      "tx_power": 11,
+      "service_uuids": [],
+      "manufacturer_data": {
+        "0x004C": "1005781cd55a38"
+      },
+      "service_data": {}
+    },
+    {
+      "address": "30:AE:7B:AE:45:3F",
+      "name": null,
+      "local_name": null,
+      "rssi": -108,
+      "tx_power": null,
+      "service_uuids": [
+        {
+          "uuid": "00001812-0000-1000-8000-00805f9b34fb",
+          "classification": "SIG-16bit (0x1812)"
+        }
+      ],
+      "manufacturer_data": {
+        "0x0046": "00ffffffffffffffffffff43524b544d"
+      },
+      "service_data": {}
+    },
+    {
+      "address": "5D:86:85:E0:23:C8",
+      "name": null,
+      "local_name": null,
+      "rssi": -108,
+      "tx_power": 11,
+      "service_uuids": [],
+      "manufacturer_data": {
+        "0x004C": "1006331ddf7efb18"
+      },
+      "service_data": {}
+    }
+  ]
+}
